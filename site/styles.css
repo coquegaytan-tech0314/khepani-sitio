@@ -1909,6 +1909,7 @@ figcaption { margin-top: var(--s-3); font-size: var(--text-sm); color: var(--mut
   height: 1.125rem;
   color: var(--navy-800);
 }
+.enroll__address + p { margin-top: var(--s-3); }
 .enroll__cta {
   display: flex;
   flex-wrap: wrap;
