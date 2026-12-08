@@ -1,0 +1,11 @@
+--- a/functions/lib/asistente.js
++++ b/functions/lib/asistente.js
+@@ -17,6 +17,8 @@
+   "https://coquegaytan-tech0314.github.io",
+   "https://institutokhepani.com",
+   "https://www.institutokhepani.com",
++  "https://institutokhepani.mx",
++  "https://www.institutokhepani.mx",
+ ]);
+ const MAX_MSG = 800;
+ const MAX_HISTORY = 8; // turns kept (user+assistant messages)

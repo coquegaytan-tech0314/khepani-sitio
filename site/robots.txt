@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://institutokhepani.com/sitemap.xml
+Sitemap: https://institutokhepani.mx/sitemap.xml
