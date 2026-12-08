@@ -1,0 +1,453 @@
+{
+  "hosting": {
+    "public": "dist",
+    "cleanUrls": true,
+    "trailingSlashBehavior": "ADD",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "redirects": [
+      {
+        "source": "/inicio-nuevo-diseno{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/khepani-refresh{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/nuestra-institucion{,/}",
+        "destination": "/#valores",
+        "type": 301
+      },
+      {
+        "source": "/calidad{,/}",
+        "destination": "/#valores",
+        "type": 301
+      },
+      {
+        "source": "/secundaria{,/}",
+        "destination": "/#niveles",
+        "type": 301
+      },
+      {
+        "source": "/preparatoria{,/}",
+        "destination": "/#niveles",
+        "type": 301
+      },
+      {
+        "source": "/primaria{,/}",
+        "destination": "/#niveles",
+        "type": 301
+      },
+      {
+        "source": "/escuela{,/}",
+        "destination": "/#niveles",
+        "type": 301
+      },
+      {
+        "source": "/contacto{,/}",
+        "destination": "/#contacto",
+        "type": 301
+      },
+      {
+        "source": "/feed{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/comments/feed{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/wp-sitemap.xml",
+        "destination": "/sitemap.xml",
+        "type": 301
+      },
+      {
+        "source": "/sitemap_index.xml",
+        "destination": "/sitemap.xml",
+        "type": 301
+      },
+      {
+        "source": "/wp-sitemap-posts-page-1.xml",
+        "destination": "/sitemap.xml",
+        "type": 301
+      },
+      {
+        "source": "/khepani-mascot-clean{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/khepani-mascot-owl{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/cancha-basketball-1{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/screenshot{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/divider2{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/finance-illustration-03{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img02{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/finance-illustration-04{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/finance-illustration-01{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/finiance-icon-01{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/finiance-icon-02{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/finiance-icon-03{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/finance-illustration-02{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/calendario-julio-diciembre{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/day_care_img_12{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/day_care_img_11{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/day_care_img_06{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/day_care_img_07{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/day_care_img_13{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/day_care_bg_02{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/icono{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/travel-landscape-17{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/ingeniero{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/derecho{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/contador-publico-2{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/licenciaturas-medico-cirujano{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/hdgdgh{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4885{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4884{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4882{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4881{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4880{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4879{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4874{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4872{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4871{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4870{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4869{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_4867{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/mapa-curricular-quimico-biologico{,/}",
+        "destination": "/#niveles",
+        "type": 301
+      },
+      {
+        "source": "/mapa-curricular-fisico-matematico{,/}",
+        "destination": "/#niveles",
+        "type": 301
+      },
+      {
+        "source": "/mapa-curricular-econimico-administrativo{,/}",
+        "destination": "/#niveles",
+        "type": 301
+      },
+      {
+        "source": "/mapa-curricular-area-humanidades-y-ciencias-sociales1{,/}",
+        "destination": "/#niveles",
+        "type": 301
+      },
+      {
+        "source": "/938a195f8810cb9b31c6503221891897_xl{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/dfg{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/group-3-copy-5{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/pencils{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/portada2-2{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/arbol{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/portada2{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/img_3781{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/logoprinci-e1554316547780{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/paz-2{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/image{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/shapes-bg-1{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/blocks-bg{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/jess-watters-483666-unsplash{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/shapes-bg-color{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/group-3-copy-6{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/pencils-1{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/dhmffh{,/}",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/wp-content/uploads/2019/07/Calendario-Julio-Diciembre.pdf",
+        "destination": "/",
+        "type": 301
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(html|js|css|json|webmanifest)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(webp|jpg|jpeg|png|woff2|pdf)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
+          }
+        ]
+      },
+      {
+        "source": "/sw.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          },
+          {
+            "key": "Service-Worker-Allowed",
+            "value": "/"
+          }
+        ]
+      }
+    ]
+  }
+}
