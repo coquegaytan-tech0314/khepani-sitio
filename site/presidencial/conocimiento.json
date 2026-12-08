@@ -208,7 +208,13 @@
         "café por mi futuro",
         "cafe por mi futuro",
         "un café",
-        "un cafe"
+        "un cafe",
+        "noche mexicana",
+        "posada",
+        "posada navideña",
+        "tradiciones",
+        "tradicion",
+        "tradición"
       ]
     },
     {
@@ -310,7 +316,24 @@
         "estudiante",
         "cct",
         "incorporada",
-        "incorporadas"
+        "incorporadas",
+        "robotica",
+        "robótica",
+        "programacion",
+        "programación",
+        "computacion",
+        "computación",
+        "matematicas",
+        "matemáticas",
+        "emprendedurismo",
+        "emprendimiento",
+        "orientacion vocacional",
+        "orientación vocacional",
+        "socioemocionales",
+        "educacion financiera",
+        "educación financiera",
+        "materias",
+        "talleres"
       ]
     },
     {
@@ -888,10 +911,12 @@
         "paz",
         "deletreo",
         "bienvenida",
-        "cafe"
+        "cafe",
+        "noche mexicana",
+        "posada"
       ],
       "title": "Eventos escolares",
-      "answer": "Información de ejemplo en las fechas. Tradiciones ya vividas en el instituto, sin día asignado en este archivo: Semana por la Paz, con los alumnos formando palabras en la cancha; Un café por mi futuro, en Preparatoria; el concurso de deletreo de Secundaria; y la bienvenida a la generación de Prepa.\n\nFecha de muestra, no oficial: jornada del huerto escolar el viernes 16 de octubre de 2026.",
+      "answer": "Información de ejemplo en las fechas. Tradiciones ya vividas en el instituto, sin día asignado en este archivo: Semana por la Paz, con los alumnos formando palabras en la cancha; Un café por mi futuro, en Preparatoria; el concurso de deletreo de Secundaria; la bienvenida a la generación de Prepa, la Noche Mexicana y la Posada Navideña.\n\nFecha de muestra, no oficial: jornada del huerto escolar el viernes 16 de octubre de 2026.",
       "sources": [
         "documentos/calendario-eventos.pdf"
       ]
@@ -939,7 +964,7 @@
         "paz"
       ],
       "title": "Eventos en el borrador",
-      "answer": "Información de ejemplo. No publique el 16 de octubre de 2026 como jornada del huerto: es una fecha de muestra. Tradiciones documentadas del instituto, sin calendario cargado: Semana por la Paz, Un café por mi futuro, concurso de deletreo y bienvenida de Prepa.",
+      "answer": "Información de ejemplo. No publique el 16 de octubre de 2026 como jornada del huerto: es una fecha de muestra. Tradiciones documentadas del instituto, sin calendario cargado: Semana por la Paz, Un café por mi futuro, concurso de deletreo, bienvenida de Prepa, Noche Mexicana y Posada Navideña.",
       "sources": [
         "documentos/calendario-eventos.pdf"
       ]
@@ -963,7 +988,7 @@
         "paz"
       ],
       "title": "Anuncios de recepción",
-      "answer": "Información de ejemplo. Si va a anunciar en recepción, diga que el calendario de eventos no está cargado. Puede mencionar las tradiciones —Semana por la Paz, Un café por mi futuro, deletreo y bienvenida de Prepa— sin dar fecha.\n\nLa jornada del huerto del viernes 16 de octubre de 2026 es solo una muestra.",
+      "answer": "Información de ejemplo. Si va a anunciar en recepción, diga que el calendario de eventos no está cargado. Puede mencionar las tradiciones —Semana por la Paz, Un café por mi futuro, deletreo, bienvenida de Prepa, Noche Mexicana y Posada Navideña— sin dar fecha.\n\nLa jornada del huerto del viernes 16 de octubre de 2026 es solo una muestra.",
       "sources": [
         "documentos/calendario-eventos.pdf"
       ]
@@ -1030,10 +1055,42 @@
         "secundaria",
         "preparatoria",
         "alumnos",
-        "grados"
+        "grados",
+        "robotica",
+        "programacion",
+        "computacion",
+        "matematicas",
+        "emprendedurismo",
+        "orientacion vocacional"
       ],
       "title": "Niveles y campus",
-      "answer": "Instituto Khépani, en Uriangato, Guanajuato, trabaja desde 2007 con cerca de 350 alumnos. Son 12 grados en 3 niveles escolarizados —Primaria, Secundaria y Preparatoria— en el mismo campus de La Joyita.\n\nPrimaria: CCT 11PPR1068V, incorporación SEG Acuerdo 053/2013 del 24 de julio de 2013, modalidad escolarizada. Secundaria: CCT 11PES0464H, incorporación SEG Acuerdo 051-2013 del 22 de julio de 2013, modalidad escolarizada, correo secundaria@institutokhepani.com. Preparatoria: CCT 11PBH0047S, incorporación SEG Acuerdo 048/2017 del 27 de julio de 2017, modalidad escolarizada, correo preparatoria@institutokhepani.com. La formación es católica.",
+      "answer": "Instituto Khépani, en Uriangato, Guanajuato, trabaja desde 2007 con cerca de 350 alumnos. Son 12 grados en 3 niveles escolarizados —Primaria, Secundaria y Preparatoria— en el mismo campus de La Joyita.\n\nPrimaria: CCT 11PPR1068V, incorporación SEG Acuerdo 053/2013 del 24 de julio de 2013, modalidad escolarizada. Secundaria: CCT 11PES0464H, incorporación SEG Acuerdo 051-2013 del 22 de julio de 2013, modalidad escolarizada, correo secundaria@institutokhepani.com. Preparatoria: CCT 11PBH0047S, incorporación SEG Acuerdo 048/2017 del 27 de julio de 2017, modalidad escolarizada, correo preparatoria@institutokhepani.com. La formación es católica.\n\nLo que destaca en cada nivel. Primaria: Robótica, Computación y Educación financiera. Secundaria: Programación, alto nivel en matemáticas y trabajo en habilidades socioemocionales. Preparatoria: Emprendedurismo, Programación y robótica, y Orientación vocacional.",
+      "sources": []
+    },
+    {
+      "id": "tradiciones",
+      "audiences": [
+        "padres",
+        "alumnos",
+        "profesores",
+        "personal"
+      ],
+      "topics": [
+        "eventos"
+      ],
+      "kind": "hecho",
+      "keywords": [
+        "tradiciones",
+        "noche mexicana",
+        "posada",
+        "navideña",
+        "paz",
+        "deletreo",
+        "cafe",
+        "bienvenida"
+      ],
+      "title": "Tradiciones del instituto",
+      "answer": "Tradiciones que ya se viven en el instituto: Semana por la Paz, con los alumnos formando palabras en la cancha; Un café por mi futuro, en Preparatoria; el concurso de deletreo de Secundaria; la bienvenida a la generación de Prepa; la Noche Mexicana y la Posada Navideña, con toda la comunidad Khépani.\n\nNo tengo fechas oficiales de estos eventos: para el calendario, llama al (445) 103-0946.",
       "sources": []
     },
     {
